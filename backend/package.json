@@ -1,0 +1,19 @@
+{
+  "name": "gt-manual",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Single-use Geetest v3/v4 manual verification relay",
+  "author": "Hlhs; MOPELotus",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "app": "node app.js",
+    "start": "node app.js",
+    "check": "node --check app.js && node --check lib/server.js && node --check lib/config.js && node --check public/verify.js"
+  },
+  "dependencies": {
+    "yaml": "^2.8.3"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "gt-manual-plugin",
+  "version": "2.0.0",
+  "author": "AthenaHibou",
+  "description": "TRSS-Yunzai / Miao-Yunzai 米游社自建人工手动验证插件（内置单文件验证页后端）",
+  "type": "module",
+  "dependencies": {
+    "chokidar": "^3.5.3",
+    "lodash": "^4.17.21",
+    "yaml": "^2.3.4"
+  }
+}

@@ -1,0 +1,11 @@
+# 1034 手动验证模式：0-关闭 1-开启 2-仅原神 3-仅星铁
+verify: 1
+
+# 手动验证后端注册地址（建议走本机 127.0.0.1，由后端 PUBLIC_ADDRESS 控制对外域名）
+verifyAddr: 'http://127.0.0.1:7833/gt/GTest/register?key=请替换为与backend一致的随机密钥'
+
+# 备用访问域名（选填，与后端 PUBLIC_ADDRESS 组成多线路同时发送给用户；需同步加入 backend ALLOWED_ORIGINS）
+backupOrigins: []
+
+# 黑名单QQ，不使用手动过码，有其他过码插件会交由下一个处理器
+blackList: []

@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+*/node_modules/
+pnpm-lock.yaml
+
+# Runtime configs & private keys (never commit!)
+/config/
+backend/config/*
+!backend/config/default_config/
+data/
+logs/
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+.settings/
+.DS_Store
+Thumbs.db

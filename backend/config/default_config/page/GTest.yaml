@@ -1,0 +1,10 @@
+# Set before public deployment. Empty allows unauthenticated registration.
+REGISTER_KEY: ''
+TTL_MS: 180000
+RESULT_TTL_MS: 30000
+MAX_TASKS: 1000
+
+# Optional filing number displayed on the verification page. Empty hides the footer.
+ICP_NUMBER: ''
+# Extra exact HTTP(S) origins for alternate proxy domains or explicit ports.
+ALLOWED_ORIGINS: []
